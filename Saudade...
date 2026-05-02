@@ -1,0 +1,48 @@
+# Mimport time
+import sys
+
+def cantar_versos(versos, atraso=2.5):
+    """Exibe os versos com um atraso para simular o canto."""
+    for verso in versos:
+        print(verso)
+        time.sleep(atraso)
+    print("\n" + "-"*30 + "\n")
+
+# Letra da Música - Quando Bate Aquela Saudade (Rubel)
+musica = [
+    ("É você que tem", 1.5),
+    ("Os olhos tão gigantes", 1.5),
+    ("E a boca tão gostosa", 1.5),
+    ("Eu não vou aguentar", 2.0),
+    ("Senta aqui do lado", 1.5),
+    ("E tira logo a roupa", 1.5),
+    ("E esquece o que não importa", 1.5),
+    ("Nem vamos conversar", 2.0),
+    ("Olha bem, mulher", 1.5),
+    ("Eu vou te ser sincero", 1.5),
+    ("Quero te ver de branco", 1.5),
+    ("Quero te ver no altar", 2.0),
+    ("Não tem medo, não", 1.5),
+    ("Eu sei, vai dar errado", 1.5),
+    ("A gente fica longe", 1.5),
+    ("E volta a namorar depois", 3.0),
+    ("Olha bem, mulher (olha bem, mulher)", 1.5),
+    ("Eu vou te ser sincero", 1.5),
+    ("Eu tô com uma vontade danada", 1.5),
+    ("De te entregar todos beijos que eu não te dei", 2.0),
+    ("E eu tô com uma saudade apertada", 1.5),
+    ("De ir dormir bem cansado", 1.5),
+    ("E de acordar do teu lado pra te dizer", 1.5),
+    ("Que eu te amo", 1.0),
+    ("Que eu te amo demais", 4.0)
+]
+
+print("🎶 Iniciando: Quando Bate Aquela Saudade - Rubel 🎶\n")
+
+# Loop para cantar
+for verso, delay in musica:
+    print(verso)
+    time.sleep(delay)
+
+print("\n🎶 Fim da música 🎶")
+-sica...-
