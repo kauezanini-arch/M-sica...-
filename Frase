@@ -1,0 +1,23 @@
+import time
+import sys
+
+def digitar_lento(texto, velocidade=0.1):
+    """
+    Função para imprimir o texto caractere por caractere
+    com um pequeno atraso.
+    """
+    for caractere in texto:
+        sys.stdout.write(caractere)
+        sys.stdout.flush()
+        time.sleep(velocidade)
+    print() 
+frase = """Eu gosto de você além do óbvio
+não é só o seu sorriso, é o jeito que ele aparece quando você nem percebe
+é a forma leve que você fala, como se o mundo não fosse tão pesado assim
+tem algo em você que acalma sem esforço e bagunça tudo ao mesmo tempo
+e por mais que eu tente explicar, sempre parece pouco perto do que você é
+porque você não é só bonita, você é daquelas que a gente sente
+e quando eu penso em alguém especial de verdade, é você que vem primeiro."""
+
+
+digitar_lento(frase, velocidade=0.08)
